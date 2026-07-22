@@ -153,9 +153,56 @@
     border-top:1px solid var(--line);padding:12px 16px;gap:10px;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
   @media(max-width:760px){.mobileCta{display:flex}body{padding-bottom:70px}}
   .mobileCta .btn{flex:1;justify-content:center}
+
+  .season{background:linear-gradient(90deg,#fff5e6,#fdf0d9);border-bottom:1px solid var(--line);
+    padding:12px 0;text-align:center}
+  .season p{font-size:13.5px;font-weight:600;color:#8a5a12;display:flex;align-items:center;justify-content:center;gap:8px}
+  .season iconify-icon{font-size:16px}
+
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;position:relative}
+  @media(max-width:760px){.steps{grid-template-columns:1fr}}
+  .step{text-align:center;position:relative}
+  .stepnum{width:52px;height:52px;border-radius:50%;background:var(--green);color:#fff;font-family:'Fraunces',serif;
+    font-size:22px;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
+  .step h4{font-size:17px;margin-bottom:8px}
+  .step p{color:var(--mut);font-size:14px;max-width:260px;margin:0 auto}
+
+  .optin{background:var(--dark);color:#fff}
+  .optinGrid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  @media(max-width:900px){.optinGrid{grid-template-columns:1fr}}
+  .optin h2{font-size:clamp(24px,3.2vw,34px);margin-bottom:14px}
+  .optin p.lead2{color:#c3ccdb;font-size:15.5px;margin-bottom:22px}
+  .optinList{list-style:none}
+  .optinList li{display:flex;gap:10px;padding:6px 0;font-size:14.5px;color:#dfe6f2}
+  .optinList li iconify-icon{color:#a3d98a;font-size:18px;flex-shrink:0}
+  .optinForm{background:#fff;border-radius:18px;padding:32px;color:var(--ink)}
+  .optinForm h3{font-size:19px;margin-bottom:6px}
+  .optinForm .sub2{color:var(--mut);font-size:13.5px;margin-bottom:20px}
+  .fld{margin-bottom:14px}
+  .fld label{display:block;font-size:12.5px;font-weight:700;color:var(--mut);text-transform:uppercase;
+    letter-spacing:.04em;margin-bottom:6px}
+  .fld input{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:9px;font-size:14.5px;
+    font-family:inherit;color:var(--ink)}
+  .fld input:focus{outline:none;border-color:var(--green)}
+  .optinForm .btn{width:100%;justify-content:center;font-size:15px;padding:14px}
+  .optinForm .fine{font-size:11.5px;color:var(--mut);text-align:center;margin-top:10px}
+
+  .faq{max-width:760px;margin:0 auto}
+  .faqItem{border-bottom:1px solid var(--line)}
+  .faqQ{display:flex;justify-content:space-between;align-items:center;padding:20px 0;cursor:pointer;
+    font-weight:700;font-size:16px}
+  .faqQ iconify-icon{color:var(--green-deep);transition:transform .25s;flex-shrink:0}
+  .faqItem.open .faqQ iconify-icon{transform:rotate(45deg)}
+  .faqA{max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .faqA p{color:var(--mut);font-size:14.5px;padding-bottom:20px;max-width:640px}
+  .faqItem.open .faqA{max-height:200px}
 </style>
 </head>
 <body>
+
+<div class="season">
+  <p><iconify-icon icon="ph:leaf-fill"></iconify-icon>Leaf season is when gutters back up fastest, book your clean before it does</p>
+</div>
 
 <nav>
   <div class="navin">
@@ -165,6 +212,7 @@
       <a href="#why">Why Us</a>
       <a href="#reviews">Reviews</a>
       <a href="#work">Our Work</a>
+      <a href="#faq">FAQ</a>
     </div>
     <div class="navcta">
       <a class="tel" href="tel:+447554179971"><iconify-icon icon="ph:phone-fill"></iconify-icon>07554 179971</a>
@@ -323,7 +371,86 @@
   </div>
 </section>
 
-<section class="ctaBand" id="quote">
+<section id="how">
+  <div class="wrap">
+    <div class="secHead" data-reveal>
+      <div class="eyebrow">How It Works</div>
+      <h2>Three steps, no surprises</h2>
+    </div>
+    <div class="steps">
+      <div class="step" data-reveal>
+        <div class="stepnum">1</div>
+        <h4>Book Online or by Phone</h4>
+        <p>Tell us what you need, get a confirmed quote before anything's scheduled.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="stepnum">2</div>
+        <h4>We Clean, Fully Insured</h4>
+        <p>Sam, Saffron, or Martin turn up and do the job right, no shortcuts.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="stepnum">3</div>
+        <h4>You Get Before &amp; After Photos</h4>
+        <p>See exactly what was done. No guessing, no trusting blind.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="optin" id="quote">
+  <div class="wrap">
+    <div class="optinGrid">
+      <div data-reveal>
+        <div class="eyebrow" style="color:#a3d98a">Free Gutter Health Check</div>
+        <h2>Not sure if your gutters need attention?</h2>
+        <p class="lead2">Leave your details and we'll get back to you with a free, no-obligation assessment, before it turns into a bigger problem.</p>
+        <ul class="optinList">
+          <li><iconify-icon icon="ph:check-circle-fill"></iconify-icon>No obligation, no pressure</li>
+          <li><iconify-icon icon="ph:check-circle-fill"></iconify-icon>Confirmed pricing before any work starts</li>
+          <li><iconify-icon icon="ph:check-circle-fill"></iconify-icon>Usually get back to you same day</li>
+        </ul>
+      </div>
+      <form class="optinForm" data-reveal onsubmit="return false">
+        <h3>Get Your Free Quote</h3>
+        <div class="sub2">Takes less than a minute</div>
+        <div class="fld"><label>Name</label><input type="text" placeholder="Your name" required></div>
+        <div class="fld"><label>Phone</label><input type="tel" placeholder="07000 000000" required></div>
+        <div class="fld"><label>Postcode</label><input type="text" placeholder="KY1 1AA" required></div>
+        <button type="submit" class="btn btn-primary"><iconify-icon icon="ph:calendar-check-bold"></iconify-icon>Get My Free Quote</button>
+        <div class="fine">No spam. Just a real quote from a real family business.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="secHead" data-reveal>
+      <div class="eyebrow">FAQ</div>
+      <h2>Good to know</h2>
+    </div>
+    <div class="faq" data-reveal>
+      <div class="faqItem open">
+        <div class="faqQ">Do I need to be home for the clean?<iconify-icon icon="ph:plus-bold"></iconify-icon></div>
+        <div class="faqA"><p>No, most jobs don't require you to be in. We'll send before and after photos so you can see exactly what was done.</p></div>
+      </div>
+      <div class="faqItem">
+        <div class="faqQ">How often should gutters be cleaned?<iconify-icon icon="ph:plus-bold"></iconify-icon></div>
+        <div class="faqA"><p>Most homes benefit from a clean twice a year, spring and autumn, more often if you're surrounded by trees.</p></div>
+      </div>
+      <div class="faqItem">
+        <div class="faqQ">Is the price confirmed before you start?<iconify-icon icon="ph:plus-bold"></iconify-icon></div>
+        <div class="faqA"><p>Always. No hidden costs, no surprise charges, the quote you're given is the price you pay.</p></div>
+      </div>
+      <div class="faqItem">
+        <div class="faqQ">Are you insured?<iconify-icon icon="ph:plus-bold"></iconify-icon></div>
+        <div class="faqA"><p>Yes, fully licensed, insured, and Safe Contractor Approved.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ctaBand" id="callquote">
   <div class="wrap">
     <h2>Get your free quote</h2>
     <p>436+ customers, 4.9 stars on Trustpilot, no hidden costs.</p>
@@ -372,6 +499,14 @@
     new IntersectionObserver((entries)=>{
       entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); } });
     },{threshold:.15}).observe(el);
+  });
+  document.querySelectorAll('.faqQ').forEach(q=>{
+    q.addEventListener('click',()=>{
+      const item = q.parentElement;
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faqItem').forEach(i=>i.classList.remove('open'));
+      if(!wasOpen) item.classList.add('open');
+    });
   });
 </script>
 
